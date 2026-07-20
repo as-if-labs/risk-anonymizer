@@ -1,0 +1,6 @@
+name,email,phone,address,age,years_licensed,postal_code_prefix,vehicle_year,vehicle_make,annual_mileage_km,claims_last_5_years,home_type
+Alice Johnson,alice.johnson@example.com,555-0101,12 Maple St Toronto ON,34,16,M5V,2019,Honda,14000,0,Condo
+Bob Smith,bob.smith@example.com,555-0102,88 Oak Ave Ottawa ON,45,27,K1A,2015,Ford,22000,2,Detached
+Carla Diaz,carla.diaz@example.com,555-0103,4 Birch Ln Windsor ON,29,10,N9A,2021,Toyota,9000,0,Apartment
+David Chen,david.chen@example.com,555-0104,231 Pine Rd Hamilton ON,52,33,L8P,2012,Chevrolet,18000,1,Detached
+Emma Wright,emma.wright@example.com,555-0105,9 Cedar Ct Kingston ON,23,5,K7L,2023,Mazda,11000,0,Townhouse
