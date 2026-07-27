@@ -30,6 +30,20 @@ python3 anonymizer.py
 
 This produces `identity.csv` and `risk_profile.csv` in the same directory.
 
+### Reassembling a record: `rejoin.py`
+
+`rejoin.py` reverses the split. It reads `identity.csv` and `risk_profile.csv`, matches rows on the shared `token` column, and writes `combined.csv` with the full record restored — all identity columns plus all risk columns, with the token included once.
+
+This models the *binding* stage of the workflow: the moment a customer actually selects a carrier and the insurer needs the complete picture — identity and risk together — to issue a policy. Up to that point, the two halves of the record are kept apart; rejoining is a deliberate, singular step rather than the default state of the data.
+
+Run it with:
+
+```bash
+python3 rejoin.py
+```
+
+This produces `combined.csv` in the same directory.
+
 ## Why separate identity from risk data?
 
 Insurance risk profiles (driving history, claims, vehicle details, home type, etc.) are sensitive on their own, but they become far more sensitive once tied directly to a name, email, phone number, and home address. Combining them in one record creates a single point of failure: any leak, breach, or unauthorized access exposes both *who someone is* and *how risky an insurer considers them* in one shot.
